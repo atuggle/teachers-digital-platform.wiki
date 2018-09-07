@@ -1,1 +1,1 @@
-[Home 2](../../wiki)
+[Home 2](../wiki)
