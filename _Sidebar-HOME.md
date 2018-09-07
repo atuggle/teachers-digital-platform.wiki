@@ -1,1 +1,1 @@
-Test home 
+[Home 2](../../wiki)
