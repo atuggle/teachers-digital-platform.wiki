@@ -1,7 +1,13 @@
-[Home 2](../wiki)
+## [Home](../wiki)
 
-[Installation](../wiki)
+## Curriculum Review Tool
+* [Overview](../wiki/crtool-overview)
+* [Install/Setup](../wiki/crtool-setup)
+* [Edit Content](../wiki/crtool-edit-content)
 
-[Editing Content](../wiki)
+## Building Block Tool
+* [Overview](../wiki/bbtool-overview)
 
-[Curriculum Review Tool](../wiki/Curriculum-Review-Tool-Sidebar)
+## Searchable Interface
+* [Overview](../wiki/search-overview)
+* [Install/Setup](../wiki/search-setup)
